@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nova OS — Télécharger</title>
-<meta name="description" content="Nova OS, un système d'exploitation écrit de zéro. Téléchargez la version 2.12.">
+<meta name="description" content="Nova OS, un système d'exploitation écrit de zéro. Téléchargez la version 2.13.">
 <style>
   :root { --nuit: #0b1220; --nuit2: #131c30; --texte: #e8ecf4; --gris: #9aa4b8; --soleil: #f5a524; --soleil2: #ffcf5c; --bord: #24304a; }
   * { box-sizing: border-box; }
@@ -47,8 +47,8 @@
   <div class="soleil"></div>
   <h1>Nova OS</h1>
   <p class="accroche">Un système d'exploitation écrit de zéro, en C et en assembleur, sans Linux en dessous. Les bonnes idées de Windows et d'Apple, sur n'importe quel PC 64 bits.</p>
-  <a class="bouton" href="nova-2.12.img" download>Télécharger Nova 2.12</a>
-  <p class="petit">Image disque · 24 Mo · démarrage BIOS et UEFI<br>SHA-256 : <code>e0c46ad5672156139cfa38a75535ab4e9262ee1286562e80a932d68b834624a6</code></p>
+  <a class="bouton" href="nova-2.13.img" download>Télécharger Nova 2.13</a>
+  <p class="petit">Image disque · 24 Mo · démarrage BIOS et UEFI<br>SHA-256 : <code>c6a5047c8fc4dd65df34935b10f6fdeeb0519fe8da7df14c98ee910bb2b9f15f</code></p>
 </header>
 
 <main>
@@ -80,9 +80,9 @@
   <h2 id="installer">Installer Nova</h2>
   <div class="alerte">⚠️ Première installation : le disque ou la clé USB choisi sera <b>entièrement effacé</b>. Sauvegardez d'abord ce qu'il contient.<br>Mise à jour : écrivez la nouvelle image sur le même disque Nova ; vos fichiers sont gardés (un disque d'avant la 2.10 est converti tout seul au démarrage).</div>
   <ol>
-    <li>Téléchargez <b>nova-2.12.img</b> avec le bouton ci-dessus.</li>
+    <li>Téléchargez <b>nova-2.13.img</b> avec le bouton ci-dessus.</li>
     <li>Sous Windows, téléchargez <a href="https://rufus.ie/fr/">Rufus</a> (gratuit).</li>
-    <li>Branchez un disque SSD USB ou une clé USB. Dans Rufus, choisissez-le, puis cliquez sur <b>SÉLECTION</b> et prenez <b>nova-2.12.img</b>.</li>
+    <li>Branchez un disque SSD USB ou une clé USB. Dans Rufus, choisissez-le, puis cliquez sur <b>SÉLECTION</b> et prenez <b>nova-2.13.img</b>.</li>
     <li>Cliquez sur <b>DÉMARRER</b>. Si Rufus le demande, choisissez <b>« Écrire en mode Image DD »</b>.</li>
     <li>Redémarrez l'ordinateur sur ce disque (touche F12, F9, F11 ou Échap au démarrage, selon la marque).</li>
   </ol>
@@ -91,7 +91,7 @@
   <table>
     <tr><td>Processeur</td><td>64 bits (presque tous les PC depuis 2008)</td></tr>
     <tr><td>Mémoire</td><td>1 Go au moins (2 Go conseillés)</td></tr>
-    <tr><td>USB</td><td>USB 3 (xHCI) ou USB 2 (EHCI) pour les disques, clés et téléphones</td></tr>
+    <tr><td>USB</td><td>USB 3 (xHCI), USB 2 (EHCI) et USB 1 (UHCI, pour les claviers et souris)</td></tr>
     <tr><td>Démarrage</td><td>BIOS ou UEFI (désactivez « Secure Boot »)</td></tr>
     <tr><td>Son</td><td>Puce Intel HD Audio (presque tous les PC depuis 2004)</td></tr>
     <tr><td>Pas encore pris en charge</td><td>Wi-Fi, Bluetooth, vidéos MP4 (H.264), processeurs 32 bits (Atom N270…)</td></tr>
@@ -101,6 +101,6 @@
   <p>Nova OS est <b>gratuit</b> : chacun peut le télécharger, l'installer et l'utiliser. Il n'est <b>pas libre</b> : tous droits réservés, seul son auteur peut le modifier ou le diffuser. Lisez la <a href="LICENCE">licence complète</a>. Les logiciels libres fournis avec Nova (BusyBox, décodeurs audio et vidéo…) gardent leur propre licence : voir <a href="LICENCES-TIERS.txt">LICENCES-TIERS.txt</a>.</p>
 </main>
 
-<footer>Nova OS 2.12 · © 2026 vonmi97-spec · Tous droits réservés</footer>
+<footer>Nova OS 2.13 · © 2026 vonmi97-spec · Tous droits réservés</footer>
 </body>
 </html>
