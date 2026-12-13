@@ -21,7 +21,7 @@ Sans l'accord écrit de l'Auteur, il est interdit :
 Seul l'Auteur peut modifier Nova et en publier de nouvelles versions.
 
 3. LOGICIELS DE TIERS
-Nova contient des logiciels libres écrits par d'autres (notamment BusyBox, bc, factor, glibc, musl, GMP, readline, ncurses et la police Inter). Ils ne sont pas concernés par l'article 2 : chacun reste sous sa propre licence (GPL, LGPL, MIT, SIL OFL…), dont les droits s'appliquent à ce logiciel précis. Leur code source est disponible sur leurs sites officiels (par exemple busybox.net, gnu.org, musl.libc.org). Les logiciels du catalogue « Nova Logiciels » ont aussi leurs propres licences.
+Nova contient des logiciels libres écrits par d'autres (notamment BusyBox, bc, factor, glibc, musl, GMP, readline, ncurses, la police Inter et les décodeurs minimp3, stb_vorbis, dr_flac et pl_mpeg ; voir LICENCES-TIERS.txt). Ils ne sont pas concernés par l'article 2 : chacun reste sous sa propre licence (GPL, LGPL, MIT, SIL OFL…), dont les droits s'appliquent à ce logiciel précis. Leur code source est disponible sur leurs sites officiels (par exemple busybox.net, gnu.org, musl.libc.org). Les logiciels du catalogue « Nova Logiciels » ont aussi leurs propres licences.
 
 4. SANS GARANTIE
 Nova est fourni « tel quel », sans aucune garantie. L'Auteur ne peut être tenu responsable d'une perte de données ou d'un dommage lié à son utilisation, dans les limites permises par la loi. Avant d'installer Nova sur un disque, sauvegardez son contenu : il sera effacé.

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nova OS — Télécharger</title>
-<meta name="description" content="Nova OS, un système d'exploitation écrit de zéro. Téléchargez la version 2.8.">
+<meta name="description" content="Nova OS, un système d'exploitation écrit de zéro. Téléchargez la version 2.9.">
 <style>
   :root { --nuit: #0b1220; --nuit2: #131c30; --texte: #e8ecf4; --gris: #9aa4b8; --soleil: #f5a524; --soleil2: #ffcf5c; --bord: #24304a; }
   * { box-sizing: border-box; }
@@ -47,13 +47,15 @@
   <div class="soleil"></div>
   <h1>Nova OS</h1>
   <p class="accroche">Un système d'exploitation écrit de zéro, en C et en assembleur, sans Linux en dessous. Les bonnes idées de Windows et d'Apple, sur n'importe quel PC 64 bits.</p>
-  <a class="bouton" href="nova-2.8.img" download>Télécharger Nova 2.8</a>
-  <p class="petit">Image disque · 22 Mo · démarrage BIOS et UEFI<br>SHA-256 : <code>c1c539873b439cac683cc7effe9c703fb6e0c89f15626b367616f2365ba727a6</code></p>
+  <a class="bouton" href="nova-2.9.img" download>Télécharger Nova 2.9</a>
+  <p class="petit">Image disque · 24 Mo · démarrage BIOS et UEFI<br>SHA-256 : <code>2ad2c64d0cc41c94ff9a2fd621ddf28b81711365e3c9d9e317e335c4d53cfeaf</code></p>
 </header>
 
 <main>
   <h2>En images</h2>
   <div class="captures">
+    <figure><img src="capture-menu.png" alt="Le menu soleil de Nova, en verre flouté"><figcaption>Le menu soleil, en verre flouté et animé (réglable).</figcaption></figure>
+    <figure><img src="capture-video.png" alt="Le Lecteur de Nova lit une vidéo"><figcaption>Le Lecteur : musique et vidéos, avec le son.</figcaption></figure>
     <figure><img src="capture-javascript.png" alt="Le Navigateur de Nova exécute une page avec du JavaScript"><figcaption>Le Navigateur fait tourner le JavaScript des pages simples.</figcaption></figure>
     <figure><img src="capture-images.png" alt="Le Navigateur de Nova affiche une photo JPEG"><figcaption>Images PNG et JPEG dans les pages web.</figcaption></figure>
     <figure><img src="capture-multitache.png" alt="Trois terminaux ouverts en même temps"><figcaption>Le multitâche : plusieurs programmes à la fois.</figcaption></figure>
@@ -62,11 +64,12 @@
 
   <h2 id="nouveautes">Ce que sait faire Nova</h2>
   <div class="grille">
-    <div class="carte"><h3>Navigateur web</h3><p>Pages en HTTPS, liens, images, JavaScript simple. Recherche avec Ecosia.</p></div>
+    <div class="carte"><h3>Son et Lecteur</h3><p>Pilote HD Audio. MP3, Ogg, FLAC, WAV, vidéos MPEG-1 et AVI.</p></div>
+    <div class="carte"><h3>Navigateur web</h3><p>HTTPS, Gemini, Gopher, images, JavaScript simple. Recherche avec Ecosia.</p></div>
     <div class="carte"><h3>Logiciels</h3><p>Un catalogue en ligne : on installe un logiciel d'un clic, sans Terminal.</p></div>
     <div class="carte"><h3>Internet</h3><p>Par le partage de connexion USB d'un téléphone. TLS 1.3 écrit de zéro.</p></div>
     <div class="carte"><h3>Sécurité</h3><p>Comptes protégés par mot de passe (PBKDF2). Certificats vérifiés.</p></div>
-    <div class="carte"><h3>Bureau</h3><p>Fenêtres, dock, menu soleil, Réglages, Fichiers, Notes.</p></div>
+    <div class="carte"><h3>Bureau</h3><p>Menu soleil en verre, dock, Réglages, Fichiers, Notes.</p></div>
     <div class="carte"><h3>64 bits</h3><p>Multitâche, fichiers jusqu'à 16 Mo, programmes Linux compatibles.</p></div>
   </div>
 
@@ -86,13 +89,14 @@
     <tr><td>Mémoire</td><td>2 Go au moins</td></tr>
     <tr><td>USB</td><td>USB 3 (xHCI) pour les disques, clés et téléphones</td></tr>
     <tr><td>Démarrage</td><td>BIOS ou UEFI (désactivez « Secure Boot »)</td></tr>
-    <tr><td>Pas encore pris en charge</td><td>Wi-Fi, Bluetooth, son, processeurs 32 bits (Atom N270…)</td></tr>
+    <tr><td>Son</td><td>Puce Intel HD Audio (presque tous les PC depuis 2004)</td></tr>
+    <tr><td>Pas encore pris en charge</td><td>Wi-Fi, Bluetooth, vidéos MP4 (H.264), processeurs 32 bits (Atom N270…)</td></tr>
   </table>
 
   <h2>Licence</h2>
-  <p>Nova OS est <b>gratuit</b> : chacun peut le télécharger, l'installer et l'utiliser. Il n'est <b>pas libre</b> : tous droits réservés, seul son auteur peut le modifier ou le diffuser. Lisez la <a href="LICENCE">licence complète</a>. Les logiciels libres fournis avec Nova (BusyBox, bc…) gardent leur propre licence.</p>
+  <p>Nova OS est <b>gratuit</b> : chacun peut le télécharger, l'installer et l'utiliser. Il n'est <b>pas libre</b> : tous droits réservés, seul son auteur peut le modifier ou le diffuser. Lisez la <a href="LICENCE">licence complète</a>. Les logiciels libres fournis avec Nova (BusyBox, décodeurs audio et vidéo…) gardent leur propre licence : voir <a href="LICENCES-TIERS.txt">LICENCES-TIERS.txt</a>.</p>
 </main>
 
-<footer>Nova OS 2.8 · © 2026 vonmi97-spec · Tous droits réservés</footer>
+<footer>Nova OS 2.9 · © 2026 vonmi97-spec · Tous droits réservés</footer>
 </body>
 </html>

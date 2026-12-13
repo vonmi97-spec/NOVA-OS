@@ -1,0 +1,36 @@
+Logiciels de tiers inclus dans Nova OS
+======================================
+
+Ces logiciels ne sont pas concernés par l'article 2 de la licence de Nova : chacun garde sa licence.
+
+pl_mpeg — décodeur vidéo MPEG-1 et audio MP2
+Dominic Szablewski — https://phoboslab.org — https://github.com/phoboslab/pl_mpeg
+Licence MIT :
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+  associated documentation files (the "Software"), to deal in the Software without restriction,
+  including without limitation the rights to use, copy, modify, merge, publish, distribute,
+  sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all copies or
+  substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+  NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+  NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+  DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
+  OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+minimp3 — décodeur MP1, MP2, MP3 — https://github.com/lieff/minimp3
+Domaine public (CC0 1.0).
+
+stb_vorbis — décodeur Ogg Vorbis — Sean Barrett — https://github.com/nothings/stb
+Domaine public (ou licence MIT, au choix).
+
+dr_flac — décodeur FLAC — David Reid — https://github.com/mackron/dr_libs
+Domaine public (ou licence MIT-0, au choix).
+
+BusyBox (GPL version 2, code source sur busybox.net), bc et factor (GNU, GPL), glibc et musl
+(LGPL, MIT), GMP, readline et ncurses (LGPL, GPL), la police Inter (SIL OFL) : livrés tels quels,
+code source sur leurs sites officiels.
