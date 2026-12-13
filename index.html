@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nova OS — Télécharger</title>
+<meta name="description" content="Nova OS, un système d'exploitation écrit de zéro. Téléchargez la version 2.8.">
+<style>
+  :root { --nuit: #0b1220; --nuit2: #131c30; --texte: #e8ecf4; --gris: #9aa4b8; --soleil: #f5a524; --soleil2: #ffcf5c; --bord: #24304a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--nuit); color: var(--texte); line-height: 1.55; }
+  a { color: var(--soleil2); }
+  .bandeau { display: flex; align-items: center; justify-content: space-between; padding: 14px 24px; font-size: 15px; }
+  .bandeau b { color: var(--soleil); font-size: 18px; }
+  .bandeau nav a { color: var(--gris); text-decoration: none; margin-left: 20px; }
+  .bandeau nav a:hover { color: var(--texte); }
+  header { text-align: center; padding: 56px 20px 40px; background: radial-gradient(ellipse at 50% 0%, #1d2a4a 0%, var(--nuit) 70%); }
+  .soleil { width: 96px; height: 96px; margin: 0 auto 24px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, var(--soleil2), var(--soleil) 70%); box-shadow: 0 0 60px 18px rgba(245,165,36,.35); }
+  h1 { font-size: clamp(36px, 7vw, 60px); margin: 0 0 10px; letter-spacing: -1px; }
+  .accroche { font-size: 19px; color: var(--gris); max-width: 620px; margin: 0 auto 30px; }
+  .bouton { display: inline-block; background: var(--soleil); color: #1b1300; font-weight: 700; font-size: 18px; padding: 15px 30px; border-radius: 14px; text-decoration: none; box-shadow: 0 6px 24px rgba(245,165,36,.35); }
+  .bouton:hover { background: var(--soleil2); }
+  .petit { font-size: 14px; color: var(--gris); margin-top: 14px; }
+  main { max-width: 980px; margin: 0 auto; padding: 0 20px 60px; }
+  h2 { font-size: 28px; margin: 56px 0 18px; }
+  .captures { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .captures figure { margin: 0; background: var(--nuit2); border: 1px solid var(--bord); border-radius: 14px; overflow: hidden; }
+  .captures img { width: 100%; display: block; }
+  .captures figcaption { padding: 10px 14px; font-size: 14px; color: var(--gris); }
+  .grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .carte { background: var(--nuit2); border: 1px solid var(--bord); border-radius: 14px; padding: 18px; }
+  .carte h3 { margin: 0 0 6px; font-size: 17px; }
+  .carte p { margin: 0; color: var(--gris); font-size: 15px; }
+  ol { padding-left: 22px; } ol li { margin-bottom: 10px; }
+  .alerte { background: #2a1d0a; border: 1px solid #5c3d0c; border-radius: 12px; padding: 14px 18px; color: #ffd99a; }
+  code { background: #1b2540; padding: 2px 6px; border-radius: 6px; font-size: 14px; word-break: break-all; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  td { padding: 9px 4px; border-bottom: 1px solid var(--bord); vertical-align: top; }
+  td:first-child { color: var(--gris); width: 38%; }
+  footer { text-align: center; color: var(--gris); font-size: 14px; padding: 30px 20px 40px; border-top: 1px solid var(--bord); }
+</style>
+</head>
+<body>
+<div class="bandeau"><b>Nova</b><nav><a href="#nouveautes">Nouveautés</a><a href="#installer">Installer</a><a href="LICENCE">Licence</a></nav></div>
+
+<header>
+  <div class="soleil"></div>
+  <h1>Nova OS</h1>
+  <p class="accroche">Un système d'exploitation écrit de zéro, en C et en assembleur, sans Linux en dessous. Les bonnes idées de Windows et d'Apple, sur n'importe quel PC 64 bits.</p>
+  <a class="bouton" href="nova-2.8.img" download>Télécharger Nova 2.8</a>
+  <p class="petit">Image disque · 22 Mo · démarrage BIOS et UEFI<br>SHA-256 : <code>c1c539873b439cac683cc7effe9c703fb6e0c89f15626b367616f2365ba727a6</code></p>
+</header>
+
+<main>
+  <h2>En images</h2>
+  <div class="captures">
+    <figure><img src="capture-javascript.png" alt="Le Navigateur de Nova exécute une page avec du JavaScript"><figcaption>Le Navigateur fait tourner le JavaScript des pages simples.</figcaption></figure>
+    <figure><img src="capture-images.png" alt="Le Navigateur de Nova affiche une photo JPEG"><figcaption>Images PNG et JPEG dans les pages web.</figcaption></figure>
+    <figure><img src="capture-multitache.png" alt="Trois terminaux ouverts en même temps"><figcaption>Le multitâche : plusieurs programmes à la fois.</figcaption></figure>
+    <figure><img src="capture-terminal.png" alt="Le terminal de Nova avec BusyBox"><figcaption>Un vrai terminal, avec BusyBox.</figcaption></figure>
+  </div>
+
+  <h2 id="nouveautes">Ce que sait faire Nova</h2>
+  <div class="grille">
+    <div class="carte"><h3>Navigateur web</h3><p>Pages en HTTPS, liens, images, JavaScript simple. Recherche avec Ecosia.</p></div>
+    <div class="carte"><h3>Logiciels</h3><p>Un catalogue en ligne : on installe un logiciel d'un clic, sans Terminal.</p></div>
+    <div class="carte"><h3>Internet</h3><p>Par le partage de connexion USB d'un téléphone. TLS 1.3 écrit de zéro.</p></div>
+    <div class="carte"><h3>Sécurité</h3><p>Comptes protégés par mot de passe (PBKDF2). Certificats vérifiés.</p></div>
+    <div class="carte"><h3>Bureau</h3><p>Fenêtres, dock, menu soleil, Réglages, Fichiers, Notes.</p></div>
+    <div class="carte"><h3>64 bits</h3><p>Multitâche, fichiers jusqu'à 16 Mo, programmes Linux compatibles.</p></div>
+  </div>
+
+  <h2 id="installer">Installer Nova</h2>
+  <div class="alerte">⚠️ Le disque ou la clé USB choisi sera <b>entièrement effacé</b>. Sauvegardez d'abord ce qu'il contient.</div>
+  <ol>
+    <li>Téléchargez <b>nova-2.8.img</b> avec le bouton ci-dessus.</li>
+    <li>Sous Windows, téléchargez <a href="https://rufus.ie/fr/">Rufus</a> (gratuit).</li>
+    <li>Branchez un disque SSD USB ou une clé USB. Dans Rufus, choisissez-le, puis cliquez sur <b>SÉLECTION</b> et prenez <b>nova-2.8.img</b>.</li>
+    <li>Cliquez sur <b>DÉMARRER</b>. Si Rufus le demande, choisissez <b>« Écrire en mode Image DD »</b>.</li>
+    <li>Redémarrez l'ordinateur sur ce disque (touche F12, F9, F11 ou Échap au démarrage, selon la marque).</li>
+  </ol>
+
+  <h2>Configuration nécessaire</h2>
+  <table>
+    <tr><td>Processeur</td><td>64 bits (presque tous les PC depuis 2008)</td></tr>
+    <tr><td>Mémoire</td><td>2 Go au moins</td></tr>
+    <tr><td>USB</td><td>USB 3 (xHCI) pour les disques, clés et téléphones</td></tr>
+    <tr><td>Démarrage</td><td>BIOS ou UEFI (désactivez « Secure Boot »)</td></tr>
+    <tr><td>Pas encore pris en charge</td><td>Wi-Fi, Bluetooth, son, processeurs 32 bits (Atom N270…)</td></tr>
+  </table>
+
+  <h2>Licence</h2>
+  <p>Nova OS est <b>gratuit</b> : chacun peut le télécharger, l'installer et l'utiliser. Il n'est <b>pas libre</b> : tous droits réservés, seul son auteur peut le modifier ou le diffuser. Lisez la <a href="LICENCE">licence complète</a>. Les logiciels libres fournis avec Nova (BusyBox, bc…) gardent leur propre licence.</p>
+</main>
+
+<footer>Nova OS 2.8 · © 2026 vonmi97-spec · Tous droits réservés</footer>
+</body>
+</html>

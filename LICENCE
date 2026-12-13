@@ -1,0 +1,35 @@
+LICENCE DE NOVA OS
+Version 1.0 — 13 décembre 2026
+
+Copyright © 2026 vonmi97-spec. Tous droits réservés.
+
+« Nova OS » (ci-après « Nova ») désigne le système d'exploitation Nova : son noyau, son bureau, ses applications, ses images disque (fichiers .img), sa documentation, son nom, son logo et le présent site. Nova appartient à son auteur, vonmi97-spec (ci-après « l'Auteur »).
+
+1. CE QUI EST PERMIS
+L'Auteur accorde gratuitement à toute personne le droit :
+  a) de télécharger l'image officielle de Nova depuis ce site ou ce dépôt ;
+  b) de l'installer sur ses propres ordinateurs, disques et clés USB ;
+  c) de l'utiliser, à titre personnel, éducatif ou professionnel.
+
+2. CE QUI EST INTERDIT
+Sans l'accord écrit de l'Auteur, il est interdit :
+  a) de modifier Nova, en tout ou en partie, ou d'en créer une version dérivée ;
+  b) de décompiler, désassembler ou chercher à retrouver le code source de Nova, sauf dans les cas où la loi l'autorise malgré cette interdiction ;
+  c) de copier Nova pour le distribuer, le publier, l'héberger ailleurs, le vendre, le louer ou l'inclure dans un autre produit ;
+  d) de retirer ou de modifier les mentions de l'Auteur, de cette licence ou du nom « Nova OS » ;
+  e) de présenter une version modifiée comme étant Nova OS.
+Seul l'Auteur peut modifier Nova et en publier de nouvelles versions.
+
+3. LOGICIELS DE TIERS
+Nova contient des logiciels libres écrits par d'autres (notamment BusyBox, bc, factor, glibc, musl, GMP, readline, ncurses et la police Inter). Ils ne sont pas concernés par l'article 2 : chacun reste sous sa propre licence (GPL, LGPL, MIT, SIL OFL…), dont les droits s'appliquent à ce logiciel précis. Leur code source est disponible sur leurs sites officiels (par exemple busybox.net, gnu.org, musl.libc.org). Les logiciels du catalogue « Nova Logiciels » ont aussi leurs propres licences.
+
+4. SANS GARANTIE
+Nova est fourni « tel quel », sans aucune garantie. L'Auteur ne peut être tenu responsable d'une perte de données ou d'un dommage lié à son utilisation, dans les limites permises par la loi. Avant d'installer Nova sur un disque, sauvegardez son contenu : il sera effacé.
+
+5. FIN DES DROITS
+Toute personne qui ne respecte pas cette licence perd automatiquement le droit d'utiliser Nova.
+
+6. DROIT APPLICABLE
+Cette licence est régie par le droit français.
+
+Pour toute demande d'autorisation : ouvrez une « issue » sur https://github.com/vonmi97-spec/NOVA-OS
