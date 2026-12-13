@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nova OS — Télécharger</title>
-<meta name="description" content="Nova OS, un système d'exploitation écrit de zéro. Téléchargez la version 2.14.">
+<meta name="description" content="Nova OS, un système d'exploitation écrit de zéro. Téléchargez la version 2.15.">
 <style>
   :root { --nuit: #0b1220; --nuit2: #131c30; --texte: #e8ecf4; --gris: #9aa4b8; --soleil: #f5a524; --soleil2: #ffcf5c; --bord: #24304a; }
   * { box-sizing: border-box; }
@@ -47,13 +47,14 @@
   <div class="soleil"></div>
   <h1>Nova OS</h1>
   <p class="accroche">Un système d'exploitation écrit de zéro, en C et en assembleur, sans Linux en dessous. Les bonnes idées de Windows et d'Apple, sur n'importe quel PC 64 bits.</p>
-  <a class="bouton" href="nova-2.14.img" download>Télécharger Nova 2.14</a>
-  <p class="petit">Image disque · 24 Mo · démarrage BIOS et UEFI<br>SHA-256 : <code>4a7ec3917b269c78462c25d3bcb81dd99adb873754cdb401e2bcf95a1c173c87</code></p>
+  <a class="bouton" href="nova-2.15.img" download>Télécharger Nova 2.15</a>
+  <p class="petit">Image disque · 24 Mo · démarrage BIOS et UEFI<br>SHA-256 : <code>4d9e6e0d7172e17b659cec93a564de3afb6db1c9c4e33f86f1a0b44bd78ce5d5</code></p>
 </header>
 
 <main>
   <h2>En images</h2>
   <div class="captures">
+    <figure><img src="capture-calculatrice.png" alt="La Calculatrice de Nova sur le bureau"><figcaption>La Calculatrice, ouverte depuis la Recherche (Ctrl+Espace).</figcaption></figure>
     <figure><img src="capture-aube.png" alt="Le soleil de Nova se lève au-dessus de l'horizon au démarrage"><figcaption>Au démarrage, le soleil se lève ; à l'arrêt, il se couche.</figcaption></figure>
     <figure><img src="capture-cle.png" alt="L'appli Fichiers de Nova montre une clé USB exFAT"><figcaption>Clés USB FAT32 et exFAT (lecture et écriture), disques NTFS (lecture).</figcaption></figure>
     <figure><img src="capture-menu.png" alt="Le menu soleil de Nova, en verre flouté"><figcaption>Le menu soleil, en verre flouté et animé (réglable).</figcaption></figure>
@@ -73,6 +74,8 @@
     <div class="carte"><h3>Sécurité</h3><p>Comptes protégés par mot de passe (PBKDF2). Certificats vérifiés.</p></div>
     <div class="carte"><h3>Bureau</h3><p>Menu soleil avec icônes, plein écran avec dock qui se cache, Réglages, Fichiers, Notes.</p></div>
     <div class="carte"><h3>NovaFS 2</h3><p>Tout le disque, fichiers de plusieurs Go, journal contre les coupures de courant.</p></div>
+    <div class="carte"><h3>Le meilleur de Windows et du Mac</h3><p>Recherche (Ctrl+Espace), Centre de contrôle, Calendrier, Alt+Tab, touche Windows, capture d'écran, Corbeille.</p></div>
+    <div class="carte"><h3>Nouvelles applis</h3><p>Calculatrice, Moniteur d'activité, Démineur, Dessin, Photos.</p></div>
     <div class="carte"><h3>Clés de Windows</h3><p>FAT32 et exFAT en lecture et écriture, NTFS en lecture. Copie dans les deux sens.</p></div>
     <div class="carte"><h3>64 bits</h3><p>Multitâche, programmes Linux compatibles.</p></div>
   </div>
@@ -80,9 +83,9 @@
   <h2 id="installer">Installer Nova</h2>
   <div class="alerte">⚠️ Première installation : le disque ou la clé USB choisi sera <b>entièrement effacé</b>. Sauvegardez d'abord ce qu'il contient.<br>Mise à jour : écrivez la nouvelle image sur le même disque Nova ; vos fichiers sont gardés (un disque d'avant la 2.10 est converti tout seul au démarrage).</div>
   <ol>
-    <li>Téléchargez <b>nova-2.14.img</b> avec le bouton ci-dessus.</li>
+    <li>Téléchargez <b>nova-2.15.img</b> avec le bouton ci-dessus.</li>
     <li>Sous Windows, téléchargez <a href="https://rufus.ie/fr/">Rufus</a> (gratuit).</li>
-    <li>Branchez un disque SSD USB ou une clé USB. Dans Rufus, choisissez-le, puis cliquez sur <b>SÉLECTION</b> et prenez <b>nova-2.14.img</b>.</li>
+    <li>Branchez un disque SSD USB ou une clé USB. Dans Rufus, choisissez-le, puis cliquez sur <b>SÉLECTION</b> et prenez <b>nova-2.15.img</b>.</li>
     <li>Cliquez sur <b>DÉMARRER</b>. Si Rufus le demande, choisissez <b>« Écrire en mode Image DD »</b>.</li>
     <li>Redémarrez l'ordinateur sur ce disque (touche F12, F9, F11 ou Échap au démarrage, selon la marque).</li>
   </ol>
@@ -101,6 +104,6 @@
   <p>Nova OS est <b>gratuit</b> : chacun peut le télécharger, l'installer et l'utiliser. Il n'est <b>pas libre</b> : tous droits réservés, seul son auteur peut le modifier ou le diffuser. Lisez la <a href="LICENCE">licence complète</a>. Les logiciels libres fournis avec Nova (BusyBox, décodeurs audio et vidéo…) gardent leur propre licence : voir <a href="LICENCES-TIERS.txt">LICENCES-TIERS.txt</a>.</p>
 </main>
 
-<footer>Nova OS 2.14 · © 2026 vonmi97-spec · Tous droits réservés</footer>
+<footer>Nova OS 2.15 · © 2026 vonmi97-spec · Tous droits réservés</footer>
 </body>
 </html>
