@@ -24,7 +24,7 @@ Nova OS est un système d'exploitation écrit de zéro, en C et en assembleur, s
 
 **Système :** Nova OS fonctionne sans Linux en dessous (confirmé par l'auteur).
 
-**Langage actuel :** l'auteur indique qu'il est « basé sur Linux ». Ce qui reste à préciser : la syntaxe, les outils de compilation, ou les appels système utilisés.
+**Langage :** C (confirmé par l'auteur). Les programmes sont compilés avec `musl-gcc -static`. Ce qui reste à préciser : les appels système propres à Nova, s'il y en a.
 
 **Ce qui est vérifiable dans le dépôt `Nova-Logiciel-` :**
 - Les programmes sont des exécutables Linux x86-64 au format ELF. Les sources C (dans `sources/`) sont compilées avec `musl-gcc -static`.
