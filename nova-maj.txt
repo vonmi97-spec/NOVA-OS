@@ -1,0 +1,5 @@
+# Mises à jour automatiques de Nova OS (lu par Réglages > À propos)
+version 2.16
+taille 25376768
+sha256 89948021e1fef99617da3acd34e5b586517e89184846f7049c2268b76be57607
+image https://vonmi97-spec.github.io/NOVA-OS/nova-2.16.img
