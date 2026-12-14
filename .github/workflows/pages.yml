@@ -25,3 +25,11 @@ jobs:
           path: .
       - id: deploiement
         uses: actions/deploy-pages@v4
+      # Prévient Bing, Ecosia, Yandex… (IndexNow) que le site a changé, pour qu'ils le relisent vite
+      - name: Prévenir les moteurs de recherche (IndexNow)
+        continue-on-error: true
+        run: |
+          sleep 20
+          curl -sS -o /dev/null -w "IndexNow : réponse %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d '{"host":"vonmi97-spec.github.io","key":"18cba3dc5a19ba32f8c6239cc6e0514d","keyLocation":"https://vonmi97-spec.github.io/NOVA-OS/18cba3dc5a19ba32f8c6239cc6e0514d.txt","urlList":["https://vonmi97-spec.github.io/NOVA-OS/","https://vonmi97-spec.github.io/NOVA-OS/nova-maj.txt"]}'
