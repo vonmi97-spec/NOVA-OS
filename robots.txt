@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vonmi97-spec.github.io/NOVA-OS/sitemap.xml
