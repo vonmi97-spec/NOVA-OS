@@ -42,6 +42,8 @@ Nova OS est un système d'exploitation écrit de zéro, en C et en assembleur, s
 
 ## 4. Interfaces système (API)
 
+**Interface système :** Nova utilise les fonctions standard de C. Les applications n'ont pas d'appels système propres à Nova : elles passent par la bibliothèque C standard.
+
 **Accès prévus pour les applications :** fichiers, réseau, son et clavier.
 
 **À COMPLÉTER :** pour chacun de ces accès, la liste des fonctions exposées, leurs paramètres et leur retour. Le détail de l'affichage et de la souris n'est pas encore défini.
