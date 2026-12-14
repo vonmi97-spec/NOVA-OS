@@ -4,8 +4,8 @@ Un système d'exploitation écrit de zéro, en C et en assembleur, sans Linux en
 
 **➡️ Site et téléchargement : https://vonmi97-spec.github.io/NOVA-OS/**
 
-- Dernière version : **2.17** : le micro et l'Enregistreur (et toujours : bureaux, copier-coller, mises à jour automatiques)
-- Fichier : `nova-2.17.img`, à écrire sur un disque ou une clé USB avec Rufus (mode Image DD)
+- Dernière version : **2.18** : Textes, le traitement de texte (.odt, .docx, PDF)
+- Fichier : `nova-2.18.img`, à écrire sur un disque ou une clé USB avec Rufus (mode Image DD)
 - Configuration : PC 64 bits, 1 Go de mémoire, USB 2 ou USB 3
 
 ## Licence

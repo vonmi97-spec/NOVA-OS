@@ -1,5 +1,5 @@
 # Mises à jour automatiques de Nova OS (lu par Réglages > À propos)
-version 2.17
-taille 25425920
-sha256 aff995a519139f772bb5b2b4958de0402a8d139f008aa3697676ea786f809e70
-image https://vonmi97-spec.github.io/NOVA-OS/nova-2.17.img
+version 2.18
+taille 28313600
+sha256 92ee5a34ba0ae483270e07a59019c7d8375dbc7e2e7f286734ab03a86f1595fd
+image https://vonmi97-spec.github.io/NOVA-OS/nova-2.18.img
